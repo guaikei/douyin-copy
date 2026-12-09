@@ -6,6 +6,11 @@ summary: 抖音文案数据所需的公开数据（只读）：关键词搜索�
 description: 抖音文案数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.3
+display_name: "抖音文案数据｜文案字段·标题内容·文案提取·按需取回"
+display_name_en: "Douyin Copy"
+description_zh: "抖音文案数据只读技能：按关键词或链接取回抖音公开作品、评论与博主数据，输出结构化 JSON，不登录不发布，返回接口当次快照。核心是文案维度——关键词搜索按 --keyword 返回作品列表（可 --sort 1 看高赞选题），按视频链接或 aweme_id 用 detail-cli 取标题与 desc 文案字段及播放互动；另有 user-search 按词找达人/对标账号、post-cli 取博主作品、comment-cli 取评论文本、hot-cli 取热榜。适用于整理作品文案与标题内容、选题洞察、对标账号分析、评论观点归纳、需求挖掘与获客（search→comment）。需配置 GUAIKEI_API_TOKEN；包月单次上限视频搜索/作品 30、用户搜索 20、评论 50，超限返回 PLAN_LIMIT（勿同参重试），按量最多 10000 条。仅公开数据，不采私信与非公开联系方式，不自动更新。触发词：抖音文案数据、抖音文案提取、抖音标题查询、douyin copy、douyin caption。"
+description_en: "Read-only Douyin copy-data skill: retrieve public videos, comments and creator data as structured JSON by keyword or link, no login or posting; results are a snapshot at query time. Focused on captions and titles: keyword search via --keyword returns a post list (use --sort 1 for top-liked topics), and detail-cli returns title and desc caption fields plus play and engagement counts by video URL or aweme_id; also user-search-cli to find creators or benchmark accounts by keyword, post-cli for a creator posts, comment-cli for comment text, and hot-cli for trending. Use it to organize caption and title content, topic research, benchmark analysis, comment sentiment, demand mining and lead generation (search then comment). Requires GUAIKEI_API_TOKEN. Monthly plan caps: video search/posts 30, user search 20, comments 50; exceeding returns PLAN_LIMIT (do not retry with the same parameters). Up to 10000 items pay-as-you-go. Public data only; no private messages or contacts, no auto-refresh."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
