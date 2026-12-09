@@ -1,6 +1,6 @@
 ---
-slug: douyin-copy
-name: douyin-copy
+slug: douyin-copy-data
+name: douyin-copy-data
 displayName: 抖音文案数据｜文案字段·标题内容·文案提取·按需取回
 summary: 抖音文案数据所需的公开数据（只读）：关键词搜索按 --keyword 返回作品列表；作品详情 detail-cli 返回标题与 desc 文案字段。输出结构化 JSON，为文案维度整理提供数据源，按需取回、不自动更新。适用于整理作品文案与标题内容。用户/达人搜索不支持粉丝量与认证类型筛选。触发词：抖音文案数据、抖音文案提取、抖音标题查询、douyin copy、douyin caption。
 description: 抖音文案数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
