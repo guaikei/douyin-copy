@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const FALLBACK_NAME = "douyin-copy-data";
+const FALLBACK_NAME = "douyin-copy";
 
 let cached = null;
 function skillName() {
